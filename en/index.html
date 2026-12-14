@@ -38,7 +38,7 @@
     </section>
     <section id="family">
       <h2>For children and families</h2>
-      <p>You can play without sharing your name, school, address, age or photo. The store version has no ads. Ask a trusted adult for help before contacting support or sharing your results. Hide private details in any screenshots you send.</p>
+      <p>You can play without sharing your name, school, address, age or photo. If you are under 18 or choose not to give your age, the game does not request test ads. Ask a trusted adult for help before contacting support or sharing your results. Hide private details in any screenshots you send.</p>
     </section>
     <section id="device">
       <h2>What stays on the device</h2>
@@ -54,7 +54,7 @@
     <section id="kvkk">
       <h2>Turkish data protection notice · collection, purpose and legal basis</h2>
       <p>The game processes your choices and progress automatically on your device. Article 5(2)(c) of Turkish Law No. 6698 covers processing directly necessary to provide a contractual feature you request. If you contact support, we receive your email address, display name, correspondence dates, message and any attachments electronically via Gmail. The same provision applies to support necessary to fulfil a contract. Troubleshooting other technical issues may be based on legitimate interests under point (f) where necessary and subject to protecting your rights. We rely on point (ç) for legal obligations and point (e) to establish, exercise or protect a right where necessary.</p>
-      <p>GitHub Pages hosts this site and logs visitor IP addresses for security. These pages cannot access your game progress. The optional age band is used only to enforce ad limits during a mobile debug session.</p>
+      <p>GitHub Pages hosts this site and logs visitor IP addresses for security. These pages cannot access your game progress. Harfence uses your age group only during that session to restrict access to test ads. It does not ask for your date of birth. The intended basis for the electronic processing described in the optional <a href="#ads">adult ad test</a> is separate explicit consent under Article 5(1) of Turkish Law No. 6698.</p>
     </section>
     <section id="retention">
       <h2>Support and retention</h2>
@@ -64,15 +64,16 @@
     </section>
     <section id="ads">
       <h2>Advertising and test versions</h2>
-      <p>This release for the App Store, Google Play and TestFlight shows no ads, makes no ad requests and does not start the Google UMP consent flow. Harfence does not track you across apps or websites. You do not need to consent to advertising.</p>
-      <p>Only in the separate developer debug build can an adult aged 18 or over turn on “Allow test ads” in Settings for the current session. The age band lasts only for the session. The game requests neither ads nor Google UMP consent for players under 18 or of unknown age.</p>
-      <p>In this test build, when Google requires a consent form, the game does not request ads regardless of your choice. You can reopen the options provided by Google during the same adult session.</p>
-      <p>If you opt in, Google UMP contacts Google to determine which privacy choices apply and show a form if needed. Google may store the choice on your device. If eligible, the app uses Google AdMob for non-personalised test ads only. Google may process your IP address, approximate region, accessible device or app identifiers, choices, impressions, taps and diagnostic data to manage preferences, deliver and limit ads, measure performance and prevent abuse. We do not attach your game profile or ask for tracking permission.</p>
+      <p><strong>Android closed test, build 12.</strong> Only non-personalised sample ads from Google are available in this Google Play test and the developer debug build. Ads are off by default. The previous Android build 11 and iOS build 10 for the App Store and TestFlight show no ads, make no ad requests and do not start the Google UMP consent process.</p>
+      <p>Adults can select Settings → Age group → 18 or older and then turn on “Allow test ads”. Choosing an age group alone does not enable ads. Harfence makes no requests for ads or Google UMP consent when an age is unknown or the player is under 18.</p>
+      <p>When you turn this on, Google UMP contacts Google to check which privacy choices apply and show a form if needed, even if no ad appears. Google may store your choice on the device. The game requests ads only if Google confirms both that no consent form is needed and that ads may be requested. If a form is required, ads remain off regardless of your answer.</p>
+      <p>When Google UMP and AdMob are in use, Google may receive your IP address and an approximate region inferred from it, privacy choices, app launches, impressions, taps, video views and performance data (crashes, freezes and launch times) over an encrypted connection. Google may process this information to manage your choices, deliver test ads, limit their frequency, measure results and prevent abuse. Harfence does not send your game profile.</p>
+      <p>Android test build 12 does not request permission to use the Google advertising identifier (AD_ID). Google may process the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">App Set ID</a> for analytics and fraud prevention. This identifier is not used to personalise or measure ads. Where applicable, Google may also process identifiers associated with accounts signed in on the device.</p>
       <p>There are no compulsory ads at launch or during questions. At most one interstitial can appear before the next round for every two completed rounds. You can choose a rewarded test ad. Once Google reports the reward and the ad closes successfully, you can receive one extra lifeline or, for an eligible completed round, 25 XP and 1 star. A local receipt prevents duplicate rewards. You can keep playing if you decline or lose your connection.</p>
     </section>
     <section id="preferences">
       <h2>Changing your choice</h2>
-      <p>Test settings appear only in the debug build. If another person uses the same device, fully close that build or reset the age choice before switching players.</p>
+      <p>Before handing the device to another player, go to Settings → Age group → Prefer not to say. Moving the app to the background may keep the session open.</p>
       <p>In Settings, turn off “Allow test ads” or select “Prefer not to say” for your age group. Where Google requires it, you can also reopen “Ad privacy settings”. Turning this off stops new ad requests. It does not reverse earlier processing or delete records already stored by Google. Reading this notice or playing the game does not express consent.</p>
       <p><a href="consent.html">Test ad preferences</a></p>
     </section>
@@ -88,9 +89,9 @@
     </section>
     <section id="transfers">
       <h2>Recipients and international transfers</h2>
-      <p>Gmail delivers and stores support and privacy correspondence. Google Play and the Apple App Store manage store accounts and downloads under their own terms. Only in eligible sessions of the separate debug build does Google UMP manage ad choices and Google AdMob provide test ads. Google may use data for its own ad delivery and security purposes. Where legally required, we disclose only necessary information to the competent authorities.</p>
+      <p>Gmail delivers and stores support and privacy correspondence. Google Play and the Apple App Store manage store accounts and downloads under their own terms. If adults opt into the <a href="#ads">ad test described above</a>, Google UMP manages privacy choices and Google AdMob may serve test ads. Google may use data for its own ad delivery and security purposes. Where legally required, we disclose only necessary information to the competent authorities.</p>
       <p>When you open these pages on GitHub Pages, GitHub logs your IP address for security even if you are signed out. These pages contain no tracking scripts from us. If you follow a link to another site, that site’s own rules apply. Harfence does not send your player profile to the private code repository or the Codemagic build service.</p>
-      <p>Gmail, Apple, GitHub and the advertising services in debug builds may process data outside Türkiye. We are reviewing the recipients, countries and legal basis for each service. Where no adequacy decision applies, appropriate safeguards under Article 9 of Turkish Law No. 6698 must be assessed for regular transfers. If a Turkish standard contract is used, it must be notified to the Turkish Data Protection Authority within five business days after all signatures are complete. Completion has not been verified. An in-game choice alone cannot authorise routine international transfers.</p>
+      <p>Gmail, Apple, GitHub and the optional test ad services may process data outside Türkiye. We are reviewing the recipients, countries and legal basis for each service. Where no adequacy decision applies, appropriate safeguards under Article 9 of Turkish Law No. 6698 must be assessed for regular transfers. If a Turkish standard contract is used, it must be notified to the Turkish Data Protection Authority within five business days after all signatures are complete. Completion has not been verified. An in-game choice alone cannot authorise routine international transfers.</p>
     </section>
     <section id="rights">
       <h2>Your rights and requests</h2>
@@ -106,7 +107,7 @@
     <section id="terms">
       <h2>Terms of use</h2>
       <p>Use Harfence for personal entertainment and learning. Minors should seek assistance from a legal guardian when needed. Do not misuse the app or infringe others’ rights. XP, badges and stars cannot be exchanged for money. Facts can change. To report an error, include the question and language. Source materials remain subject to their owners’ rights. Changes will appear here with dates and we will request new choices where required. Mandatory consumer rights are unaffected.</p>
-      <p>The app is for personal use. Respect third-party rights and do not redistribute question packs without permission. The core game has no paid purchases. Updates can change the available questions. Support emails, online notices and ad tests in the developer build require an internet connection. Your provider may charge for data. Uninstalling the app can cause loss of local progress. Remove private details before submitting a support request and share only what is necessary.</p>
+      <p>The app is for personal use. Respect third-party rights and do not redistribute question packs without permission. The core game has no paid purchases. Updates can change the available questions. Support emails, online notices and optional ad tests require an internet connection. Your provider may charge for data. Uninstalling the app can cause loss of local progress. Remove private details before submitting a support request and share only what is necessary.</p>
     </section>
   </main>
   <footer>
